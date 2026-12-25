@@ -1,39 +1,23 @@
-# Project-Solidity (for my metaceafters assignment of Ethereum begineer cource)
-Let’s Create a Token, Together!
+# My first token
 
-# MyToken Solidity Contract
+The smallest useful token: a name, a symbol, a total and a list of who has what. Written from scratch, without a library, to see how the numbers move.
 
-`MyToken` is a basic ERC20-like token with mint and burn functionalities.
+- `mint` adds to a balance and to the total.
+- `burn` takes away from both, and refuses if there isn't enough.
 
-## Features
+It's called My Unique Token, symbol MUT.
 
-- **Public Variables**: 
-  - `tokenName`: "My Unique Token"
-  - `tokenAbbr`: "MUT"
-  - `totalSupply`: 0
+## Try it
 
-- **Mapping**: `balances` tracks address balances.
+```sh
+npm install
+npm test
+```
 
-- **Functions**:
-  - `mint(address recipient, uint amount)`: Increases total supply and recipient's balance by `amount`.
-  - `burn(address holder, uint amount)`: Decreases total supply and holder's balance by `amount`, requiring sufficient balance.
+Three tests run on your own machine, with no wallet. You can also paste `contracts/TokenContract.sol` into [Remix](https://remix.ethereum.org).
 
-## Usage
+## Worth knowing
 
-### Deploy
+Anyone can mint or burn for any address, because that's what the exercise asked for. It isn't an ERC-20 and shouldn't hold value. For one with proper permissions, see [CoffeeShopToken](https://github.com/SUPREME-AKASH-DEVELOPER/CoffeeShopToken-ERC20-Token-Project).
 
-1. Compile and deploy the contract using a Solidity compiler (e.g., Remix, Truffle).
-
-### Interact
-
-1. **Mint Tokens**: `mint(0xAddress, 100)`
-2. **Burn Tokens**: `burn(0xAddress, 50)`
-
-## License
-
-MIT License.
-
-## Contact
-
-Email: akashlakhwan2329@gmail.com
-
+Made for the Metacrafters Ethereum beginner course.
